@@ -2,7 +2,7 @@ As an added layer of security on the original repo, collaborators will be requir
 
 # Review a Pull Request
 
-1. Go to the original repo [This is the Way]() and select the pull requests tab.
+1. Go to the original repo [This is the Way](https://github.com/kera-cudmore/this-is-the-way/) and select the pull requests tab.
 
 2. Select a pull request you would like to review.
 
